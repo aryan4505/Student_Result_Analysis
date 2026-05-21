@@ -1,0 +1,9 @@
+Student_ID,Name,Math,Science,English,total,percentage,grade,result
+101,Aryan,85,78,90,253,84.33333333333334,A,Pass
+102,Rahul,67,72,60,199,66.33333333333333,C,Pass
+103,Neha,92,88,95,275,91.66666666666666,A+,Pass
+104,Simran,45,55,50,150,50.0,Fail,Pass
+105,Karan,76,80,70,226,75.33333333333333,B,Pass
+106,Priya,89,91,93,273,91.0,A+,Pass
+107,Amit,58,64,61,183,61.0,C,Pass
+108,Riya,95,98,97,290,96.66666666666667,A+,Pass
